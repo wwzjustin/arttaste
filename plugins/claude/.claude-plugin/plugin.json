@@ -1,0 +1,22 @@
+{
+  "name": "arttaste",
+  "displayName": "ArtTaste",
+  "version": "0.1.0",
+  "description": "Ask Claude about the art and concerts you've recorded in ArtStory and Music Journals, and save concerts as drafts you confirm in the app.",
+  "author": {
+    "name": "Justin Wang",
+    "url": "https://artstory.app"
+  },
+  "homepage": "https://artstory.app/arttaste",
+  "privacyPolicyUrl": "https://artstory.app/privacy",
+  "repository": "https://github.com/wwzjustin/arttaste",
+  "license": "MIT",
+  "keywords": [
+    "art",
+    "concerts",
+    "classical-music",
+    "journal",
+    "museums"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

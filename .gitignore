@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+context.md
+TODO.md
+gtm/
+docs/
+server/

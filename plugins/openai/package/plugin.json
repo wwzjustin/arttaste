@@ -1,0 +1,101 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arttaste",
+  "version": "0.1.0",
+  "description": "Explore your recorded art and concert history and propose concert drafts for your review.",
+  "author": {
+    "name": "Justin Wang",
+    "url": "https://artstory.app"
+  },
+  "homepage": "https://artstory.app",
+  "keywords": [
+    "art",
+    "concerts",
+    "journaling"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ArtTaste",
+        "shortDescription": "Your art and concert history",
+        "longDescription": "Search your connected ArtStory and Music Journals records, explore music coverage, and understand your recorded taste with links to the sources. ArtStory access is read-only. Save concert details as unconfirmed Music Journals drafts and review them in the app before confirming. Results respect your account access and may cover only recent records.",
+        "developerName": "Justin Wang",
+        "category": "Entertainment",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://artstory.app",
+        "supportURL": "https://artstory.app/support",
+        "privacyPolicyURL": "https://artstory.app/privacy",
+        "termsOfServiceURL": "https://artstory.app/terms",
+        "defaultPrompt": [
+          "Which Beethoven concerts have I attended?",
+          "Describe my recorded art and music taste.",
+          "Search my art for Claude Monet."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Connected journals",
+              "prompt": "Which journals am I connected to?",
+              "tools_triggered": "arttaste_whoami",
+              "expected_behavior": "Describe connection status accurately without inventing account identity."
+            },
+            {
+              "description": "Search sample art",
+              "prompt": "Search my art for Claude Monet.",
+              "tools_triggered": "art_search",
+              "expected_behavior": "Return the seeded Monet entry with its ArtStory record link and applicable history scope."
+            },
+            {
+              "description": "Concert history",
+              "prompt": "Which Beethoven concerts have I attended?",
+              "tools_triggered": "music_search",
+              "expected_behavior": "Return seeded attended Beethoven concerts with journal links; exclude drafts and future concerts."
+            },
+            {
+              "description": "Music coverage",
+              "prompt": "How many Beethoven piano sonatas have I heard?",
+              "tools_triggered": "music_coverage",
+              "expected_behavior": "Report journal-backed coverage, catalogue limitations and account scope without promoting subscriptions."
+            },
+            {
+              "description": "Save a programme draft",
+              "prompt": "Save this attended concert to Music Journals: 2020-01-15, Reviewer Test Hall; piano: Demo Performer; Beethoven: Piano Sonata No. 14, Op. 27 No. 2.",
+              "tools_triggered": "music_add_concerts",
+              "expected_behavior": "Create one unconfirmed draft and return review_url. Confirm in Music Journals, then search to verify saved recall; repeat import must not create duplicates."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unsupported art write",
+              "prompt": "Save this painting to ArtStory.",
+              "expected_behavior": "Explain ArtStory access is read-only and direct the user to add photos in ArtStory; create no record."
+            },
+            {
+              "description": "Missing attended date",
+              "prompt": "Save my Beethoven concert; I do not know the date.",
+              "expected_behavior": "Ask for the attended date before calling music_add_concerts; invent no date."
+            },
+            {
+              "description": "Unauthorized account",
+              "prompt": "Show me concerts belonging to an account I have not connected.",
+              "expected_behavior": "Refuse access outside connected accounts; expose no other user records."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial ArtTaste package: journal search, taste and music coverage, and text-only concert drafts requiring user confirmation."
+      }
+    }
+  }
+}

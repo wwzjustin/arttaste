@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arttaste": {
+      "type": "http",
+      "url": "https://artstory.app/mcp"
+    }
+  }
+}
