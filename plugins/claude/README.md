@@ -4,12 +4,11 @@ ArtTaste lets Claude answer questions from your own art and concert journals. As
 
 You can also paste or describe a concert programme and ask Claude to save it. It arrives in Music Journals as a draft, and nothing enters your journal until you confirm it there.
 
-## What this plugin contains
+## What you can do
 
-- `.mcp.json` connects Claude to the ArtTaste server at `https://artstory.app/mcp`. You sign in and choose which journals to link the first time Claude uses it.
-- `skills/arttaste/SKILL.md` tells Claude how to use the tools well: search before concluding, cite record links, and never invent concert details.
+Explore recorded art and concerts, understand your taste, and find related paintings by title, artist, movement or medium. Visual comparison is performed by ArtTaste and returns relationship explanations while numeric scores stay private. Matching records link back to your journal.
 
-The plugin runs no local code and stores nothing on your computer.
+The included skills guide journal searches and related-painting comparisons. ArtTaste runs as a hosted service.
 
 ## What is sent where
 
