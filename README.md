@@ -10,9 +10,8 @@ ArtTaste connects ChatGPT, Codex and Claude to your own [ArtStory](https://artst
 - “Which Beethoven concerts have I attended?”
 - “Which Beethoven piano sonatas have I heard live?”
 - “Describe my recorded art and music taste.”
-- “Save this attended concert to Music Journals,” followed by its date and programme.
 
-Concert imports create drafts. Review and confirm them in Music Journals before they enter your saved history. Add art photos directly in ArtStory.
+ArtTaste is read-only. Add or edit art and concert records in ArtStory and Music Journals.
 
 ## Connect your journals
 
@@ -33,7 +32,7 @@ Both packages use the hosted MCP endpoint `https://artstory.app/mcp`. The packag
 
 ## Privacy and control
 
-ArtTaste accesses only the journals you connect. ArtStory access is read-only. Music Journals writes create reviewable drafts. The plugin packages contain no login credentials. Manage or disconnect your journals through the connection settings described in the setup guide.
+ArtTaste accesses only the journals you connect. Both journals are read-only through ArtTaste. The plugin packages contain no login credentials. Manage or disconnect your journals through the connection settings described in the setup guide.
 
 [ArtStory privacy](https://artstory.app/privacy) · [Music Journals privacy](https://music.artstory.app/privacy) · [Terms](https://artstory.app/terms)
 

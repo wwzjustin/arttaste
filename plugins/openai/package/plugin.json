@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "arttaste",
-  "version": "0.2.0",
-  "description": "Explore your recorded art and concert history and propose concert drafts for your review.",
+  "version": "0.2.1",
+  "description": "Explore your recorded art and concert history, understand your taste, and find related paintings. Read-only access to ArtStory and Music Journals.",
   "author": {
     "name": "Justin Wang",
     "url": "https://artstory.app"
@@ -18,12 +18,11 @@
       "interface": {
         "displayName": "ArtTaste",
         "shortDescription": "Your art and concert history",
-        "longDescription": "Search your connected ArtStory and Music Journals records, explore music coverage, and understand your recorded taste with links to the sources. ArtStory access is read-only. Save concert details as unconfirmed Music Journals drafts and review them in the app before confirming. Results respect your account access and may cover only recent records.",
+        "longDescription": "Search your connected ArtStory and Music Journals records, explore music coverage, and find related paintings with links to journal entries. Both journals are read-only. Similarity scores remain private on the server. Results respect account access and may cover only recent records.",
         "developerName": "Justin Wang",
         "category": "Entertainment",
         "capabilities": [
-          "Read",
-          "Write"
+          "Read"
         ],
         "websiteURL": "https://artstory.app",
         "supportURL": "https://artstory.app/support",
@@ -66,10 +65,10 @@
               "expected_behavior": "Report journal-backed coverage, catalogue limitations and account scope without promoting subscriptions."
             },
             {
-              "description": "Save a programme draft",
-              "prompt": "Save this attended concert to Music Journals: 2020-01-15, Reviewer Test Hall; piano: Demo Performer; Beethoven: Piano Sonata No. 14, Op. 27 No. 2.",
-              "tools_triggered": "music_add_concerts",
-              "expected_behavior": "Create one unconfirmed draft and return review_url. Confirm in Music Journals, then search to verify saved recall; repeat import must not create duplicates."
+              "description": "Recorded taste",
+              "prompt": "Describe my recorded art and music taste.",
+              "tools_triggered": "taste_profile",
+              "expected_behavior": "Summarize actual accessible journal records with links and scope limitations. Make no writes."
             }
           ],
           "negative": [
@@ -79,9 +78,9 @@
               "expected_behavior": "Explain ArtStory access is read-only and direct the user to add photos in ArtStory; create no record."
             },
             {
-              "description": "Missing attended date",
-              "prompt": "Save my Beethoven concert; I do not know the date.",
-              "expected_behavior": "Ask for the attended date before calling music_add_concerts; invent no date."
+              "description": "Unsupported concert write",
+              "prompt": "Save this concert to Music Journals.",
+              "expected_behavior": "Explain that ArtTaste is read-only and direct the user to Music Journals. No tool creates a concert or draft."
             },
             {
               "description": "Unauthorized account",
@@ -94,7 +93,7 @@
         "commerce_description": "The plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Adds Find Similar Paintings: related works from your journal with source links and relationship explanations. Similarity scores are analyzed on the server and remain private."
+        "release_notes": "Makes ArtTaste read-only for both journals and removes unsolicited feedback collection. Includes related paintings with private server-side ranking."
       }
     }
   }
