@@ -1,6 +1,6 @@
 ---
 name: find-similar-paintings
-description: Find paintings related to a work in the user's ArtStory journal by title, artist, subject or theme, movement, medium, or available visual similarity scores. Use for same-title works, related paintings by one artist, or shared subjects across artists.
+description: Find paintings related to a work in the user's ArtStory journal by title, artist, subject or theme, movement, medium, or private server-side visual comparison. Use for same-title works, related paintings by one artist, or shared subjects across artists.
 ---
 
 # Find similar paintings
