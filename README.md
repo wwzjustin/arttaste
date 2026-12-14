@@ -30,6 +30,16 @@ Access follows your connected account and its history limits. An empty search me
 
 Both packages use the hosted MCP endpoint `https://artstory.app/mcp`. The packages contain connection settings, usage skills and listing assets. Journal data and authentication are handled by the hosted service.
 
+## Muse connector
+
+ArtTaste has also been submitted to Muse as an MCP connector; review is pending. That submission connects directly to `https://artstory.app/mcp` and does not install either plugin package or their bundled skills. Availability in Muse is subject to its review and account-access requirements.
+
+## Release versions
+
+The current ArtTaste release is **0.2.1**. The Claude and OpenAI package manifests use that version, and the hosted MCP reports it when initialized. Muse reads the server's reported version and tool list; a saved directory snapshot may lag a deployment. The domain-ownership verification address is separate and contains no release version.
+
+Package publication and connector approval happen separately on each platform. A matching version label identifies the intended release; it does not replace code review or functional testing.
+
 ## Privacy and control
 
 ArtTaste accesses only the journals you connect. Both journals are read-only through ArtTaste. The plugin packages contain no login credentials. Manage or disconnect your journals through the connection settings described in the setup guide.
