@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "arttaste",
-  "version": "0.2.1",
-  "description": "Explore your recorded art and concert history, understand your taste, and find related paintings. Read-only access to ArtStory and Music Journals.",
+  "version": "0.2.2",
+  "description": "Ask about the art you've seen and the concerts you've heard: \"Where did I see that Monet?\" \"When did I last hear Mahler?\" Answers come from what you've saved in ArtStory (art) or Music Journals (concerts). You need a free account in one of them, with at least one artwork or concert saved. ArtTaste can read your journals but never change them.",
   "author": {
     "name": "Justin Wang",
     "url": "https://artstory.app"
@@ -17,8 +17,8 @@
     "com.openai": {
       "interface": {
         "displayName": "ArtTaste",
-        "shortDescription": "Your art and concert history",
-        "longDescription": "Search your connected ArtStory and Music Journals records, explore music coverage, and find related paintings with links to journal entries. Both journals are read-only. Similarity scores remain private on the server. Results respect account access and may cover only recent records.",
+        "shortDescription": "Ask your art & concert journal",
+        "longDescription": "Ask about the art you've seen and the concerts you've heard: \"Where did I see that Monet?\" \"When did I last hear Mahler?\" Answers come from what you've saved in ArtStory (art) or Music Journals (concerts). You need a free account in one of them, with at least one artwork or concert saved. ArtTaste can read your journals but never change them.",
         "developerName": "Justin Wang",
         "category": "Entertainment",
         "capabilities": [
@@ -93,7 +93,7 @@
         "commerce_description": "The plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Makes ArtTaste read-only for both journals and removes unsolicited feedback collection. Includes related paintings with private server-side ranking."
+        "release_notes": "Explains what you need before you start: a free ArtStory or Music Journals account with something saved. When a journal is empty, ArtTaste now says so and links to where you can add your first photo or concert. No tool changes."
       }
     }
   }

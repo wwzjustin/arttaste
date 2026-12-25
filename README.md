@@ -13,6 +13,10 @@ ArtTaste connects ChatGPT, Codex and Claude to your own [ArtStory](https://artst
 
 ArtTaste is read-only. Add or edit art and concert records in ArtStory and Music Journals.
 
+## Before you start
+
+ArtTaste answers from what you have saved. You need a free account in ArtStory (art) or Music Journals (concerts), with at least one artwork or concert saved. A new account starts empty.
+
 ## Connect your journals
 
 1. Follow the [setup guide](https://artstory.app/arttaste) for your assistant.
@@ -36,7 +40,7 @@ ArtTaste has also been submitted to Muse as an MCP connector; review is pending.
 
 ## Release versions
 
-The current ArtTaste release is **0.2.1**. The Claude and OpenAI package manifests use that version, and the hosted MCP reports it when initialized. Muse reads the server's reported version and tool list; a saved directory snapshot may lag a deployment. The domain-ownership verification address is separate and contains no release version.
+The current ArtTaste release is **0.2.2**. The Claude and OpenAI package manifests use that version, and the hosted MCP reports it when initialized. Muse reads the server's reported version and tool list; a saved directory snapshot may lag a deployment. The domain-ownership verification address is separate and contains no release version.
 
 Package publication and connector approval happen separately on each platform. A matching version label identifies the intended release; it does not replace code review or functional testing.
 

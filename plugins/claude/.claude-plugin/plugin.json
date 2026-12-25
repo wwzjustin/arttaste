@@ -1,8 +1,8 @@
 {
   "name": "arttaste",
   "displayName": "ArtTaste",
-  "version": "0.2.1",
-  "description": "Explore your recorded art and concert history, understand your taste, and find related paintings. Read-only access to ArtStory and Music Journals.",
+  "version": "0.2.2",
+  "description": "Ask about the art you've seen and the concerts you've heard: \"Where did I see that Monet?\" \"When did I last hear Mahler?\" Answers come from what you've saved in ArtStory (art) or Music Journals (concerts). You need a free account in one of them, with at least one artwork or concert saved. ArtTaste can read your journals but never change them.",
   "author": {
     "name": "Justin Wang",
     "url": "https://artstory.app"
